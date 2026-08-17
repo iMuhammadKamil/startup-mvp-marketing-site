@@ -1,0 +1,725 @@
+/* ============================================================
+   ShotSheet — main stylesheet (entry point)
+   Imports the token layer and the global layer.
+   Component styles for future sections land below, organized
+   by section, so later phases can extend without touching the
+   base files.
+   ============================================================ */
+
+@import url("tokens.css");
+@import url("global.css");
+
+/*
+  Section: Problem / Value Proposition
+  - .problem-alternative: honest "current stack" note under the lead
+  - .problem-grid: 1-col mobile -> 2x2 at 768px (static cards)
+  - .quote-strip: mono technician-voice strip inside the parts card
+  - .problem-value: centered value-proposition h3 below the grid
+*/
+
+.problem-alternative {
+  margin-top: var(--space-4);
+  max-width: var(--measure-body);
+  font-size: var(--text-small);
+  line-height: var(--leading-small);
+  color: var(--color-neutral-600);
+  border-left: 2px solid var(--color-primary-200);
+  padding-left: var(--space-4);
+}
+
+.problem-grid {
+  list-style: none;
+  display: grid;
+  gap: var(--space-6);
+  margin-top: var(--space-6);
+}
+
+.problem-card {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.problem-card__title {
+  font-size: var(--text-h3);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-h3);
+  letter-spacing: var(--tracking-h3);
+  color: var(--color-neutral-800);
+}
+
+.problem-card__text {
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  color: var(--color-neutral-600);
+  max-width: 45ch;
+}
+
+.quote-strip {
+  font-family: var(--font-mono);
+  font-size: var(--text-small);
+  line-height: var(--leading-eyebrow);
+  color: var(--color-primary-800);
+  background: var(--color-primary-50);
+  border: 1px solid var(--color-primary-200);
+  border-radius: var(--radius-lg);
+  padding: var(--space-3) var(--space-4);
+}
+
+.problem-value {
+  margin-top: var(--space-12);
+  display: flex;
+  justify-content: center;
+}
+
+.problem-value__title {
+  max-width: 45ch;
+  font-size: var(--text-h3);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-h3);
+  letter-spacing: var(--tracking-h3);
+  text-align: center;
+  color: var(--color-neutral-800);
+}
+
+@media (min-width: 768px) {
+  .problem-grid {
+    grid-template-columns: repeat(2, 1fr);
+    margin-top: var(--space-10);
+  }
+
+  .problem-value {
+    margin-top: var(--space-16);
+  }
+}
+
+/*
+  Section: Features
+  - .feature-grid: 1-col mobile -> 3-col at 1024px (static cards)
+  - .feature-card__icon: 48px primary-50 tile with 24px inline SVG (decorative)
+  - .feature-card__connects: mono line tying each piece to the next
+  - .features-note: honesty footnote
+*/
+
+.feature-grid {
+  list-style: none;
+  display: grid;
+  gap: var(--space-6);
+  margin-top: var(--space-6);
+}
+
+.feature-card {
+  display: grid;
+  gap: var(--space-4);
+  align-content: start;
+}
+
+.feature-card__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-lg);
+  background: var(--color-primary-50);
+  color: var(--color-primary-700);
+}
+
+.feature-card__icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.feature-card__title {
+  font-size: var(--text-h3);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-h3);
+  letter-spacing: var(--tracking-h3);
+  color: var(--color-neutral-800);
+}
+
+.feature-card__text {
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  color: var(--color-neutral-600);
+  max-width: 45ch;
+}
+
+.feature-card__connects {
+  font-family: var(--font-mono);
+  font-size: var(--text-caption);
+  line-height: var(--leading-eyebrow);
+  color: var(--color-neutral-500);
+}
+
+.features-note {
+  margin-top: var(--space-8);
+  font-size: var(--text-small);
+  line-height: var(--leading-small);
+  text-align: center;
+  color: var(--color-neutral-500);
+}
+
+@media (min-width: 768px) {
+  .feature-grid {
+    margin-top: var(--space-10);
+  }
+}
+
+@media (min-width: 1024px) {
+  .feature-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .features-note {
+    margin-top: var(--space-12);
+  }
+}
+
+/*
+  Section: Workflow / How it works
+  - .workflow-steps: vertical timeline on mobile (48px left rail, mono
+    timestamps, connecting line + dots) -> 3-col cards at 1024px
+  - .workflow-strip: mini job row reusing the hero jobsheet components
+    (jobsheet__name / jobsheet__meta / chip), purely decorative
+*/
+
+.workflow-steps {
+  list-style: none;
+  position: relative;
+  display: grid;
+  gap: var(--space-6);
+  margin-top: var(--space-6);
+}
+
+.workflow-steps::before {
+  content: "";
+  position: absolute;
+  top: var(--space-6);
+  bottom: var(--space-6);
+  left: 47px;
+  width: 2px;
+  background: var(--color-primary-200);
+}
+
+.workflow-step {
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  gap: var(--space-4);
+}
+
+.workflow-step__rail {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.workflow-step__time {
+  font-family: var(--font-mono);
+  font-size: var(--text-timestamp);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-eyebrow);
+  color: var(--color-primary-700);
+  white-space: nowrap;
+}
+
+.workflow-step__rail::before {
+  content: "";
+  position: absolute;
+  top: 28px;
+  left: 50%;
+  width: 12px;
+  height: 12px;
+  border-radius: var(--radius-full);
+  background: var(--color-primary-700);
+  transform: translateX(-50%);
+}
+
+.workflow-step__content {
+  display: grid;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.workflow-step__meta {
+  font-family: var(--font-mono);
+  font-size: var(--text-caption);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-eyebrow);
+  letter-spacing: var(--tracking-caption);
+  text-transform: uppercase;
+  color: var(--color-neutral-600);
+}
+
+.workflow-step__title {
+  font-size: var(--text-h3);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-h3);
+  letter-spacing: var(--tracking-h3);
+  color: var(--color-neutral-800);
+}
+
+.workflow-step__text {
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  color: var(--color-neutral-600);
+  max-width: 45ch;
+}
+
+.workflow-strip {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+  background: var(--color-neutral-50);
+  border: 1px solid var(--color-neutral-200);
+  border-radius: var(--radius-lg);
+}
+
+.workflow-strip__body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  flex: 1;
+}
+
+@media (min-width: 768px) {
+  .workflow-steps {
+    margin-top: var(--space-10);
+  }
+
+  .workflow-steps::before {
+    left: 55px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .workflow-steps {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .workflow-steps::before,
+  .workflow-step__rail::before {
+    content: none;
+  }
+
+  .workflow-step {
+    display: block;
+  }
+
+  .workflow-step__rail {
+    display: flex;
+    justify-content: flex-start;
+    margin-bottom: var(--space-3);
+  }
+}
+
+/*
+  Section: Pricing / Business Model
+  - .pricing-card: single honest card (no fake tier comparison), centered
+  - .pricing-card__badge: mono chip for the "free while we build" state
+  - .pricing-card__list: checkmark list of what waitlist members get
+  - .pricing-later: "what we will charge for later" explanation list
+*/
+
+.pricing-card {
+  max-width: 640px;
+  margin: var(--space-6) auto 0;
+  display: grid;
+  gap: var(--space-5);
+  justify-items: start;
+}
+
+.pricing-card__badge {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  padding: 4px 14px;
+  font-family: var(--font-mono);
+  font-size: var(--text-caption);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-eyebrow);
+  letter-spacing: var(--tracking-caption);
+  text-transform: uppercase;
+  color: var(--color-primary-800);
+  background: var(--color-primary-50);
+  border: 1px solid var(--color-primary-200);
+  border-radius: var(--radius-full);
+}
+
+.pricing-card__title {
+  font-size: var(--text-h3);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-h3);
+  letter-spacing: var(--tracking-h3);
+  color: var(--color-neutral-800);
+}
+
+.pricing-card__text {
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  color: var(--color-neutral-600);
+  max-width: 55ch;
+}
+
+.pricing-card__list {
+  list-style: none;
+  display: grid;
+  gap: var(--space-3);
+}
+
+.pricing-card__list li {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  color: var(--color-neutral-700);
+  max-width: 55ch;
+}
+
+.pricing-card__list li::before {
+  content: "\2713";
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  margin-top: 3px;
+  font-size: 12px;
+  font-weight: var(--weight-bold);
+  color: var(--color-white);
+  background: var(--color-primary-700);
+  border-radius: var(--radius-full);
+}
+
+.pricing-card__note {
+  font-family: var(--font-mono);
+  font-size: var(--text-caption);
+  line-height: var(--leading-eyebrow);
+  color: var(--color-neutral-500);
+  max-width: 55ch;
+}
+
+.pricing-card__cta {
+  width: 100%;
+}
+
+@media (min-width: 480px) {
+  .pricing-card__cta {
+    width: auto;
+  }
+}
+
+.pricing-later {
+  max-width: 640px;
+  margin: var(--space-12) auto 0;
+  display: grid;
+  gap: var(--space-4);
+  border-top: 1px solid var(--color-neutral-200);
+  padding-top: var(--space-8);
+}
+
+.pricing-later__title {
+  font-size: var(--text-h3);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-h3);
+  letter-spacing: var(--tracking-h3);
+  color: var(--color-neutral-800);
+}
+
+.pricing-later__intro {
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  color: var(--color-neutral-600);
+  max-width: 55ch;
+}
+
+.pricing-later__list {
+  list-style: none;
+  display: grid;
+  gap: var(--space-3);
+}
+
+.pricing-later__list li {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  color: var(--color-neutral-700);
+  max-width: 55ch;
+}
+
+.pricing-later__list li::before {
+  content: "";
+  flex-shrink: 0;
+  width: 7px;
+  height: 7px;
+  margin-top: 9px;
+  border-radius: var(--radius-full);
+  background: var(--color-primary-600);
+}
+
+.pricing-later__note {
+  font-size: var(--text-small);
+  line-height: var(--leading-small);
+  color: var(--color-neutral-500);
+  max-width: 55ch;
+}
+
+@media (min-width: 768px) {
+  .pricing-card {
+    margin-top: var(--space-10);
+  }
+}
+
+/*
+  Section: FAQ
+  - .faq: single-column accordion list, max-width 720px, gap 12px
+  - details/summary pattern: native HTML, keyboard-accessible, works
+    without JS (content stays toggleable when scripts are disabled)
+  - .faq-item__summary: 48px-tall header, visible focus ring, CSS-only
+    chevron that rotates when the item is [open]
+*/
+
+.faq {
+  max-width: 720px;
+  margin: var(--space-6) auto 0;
+  display: grid;
+  gap: var(--space-3);
+}
+
+@media (min-width: 768px) {
+  .faq {
+    margin-top: var(--space-10);
+  }
+}
+
+.faq-item {
+  background: var(--color-white);
+  border: 1px solid var(--color-neutral-200);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-xs);
+  overflow: hidden;
+}
+
+.faq-item[open] {
+  border-color: var(--color-neutral-300);
+  box-shadow: var(--shadow-sm);
+}
+
+.faq-item__summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  min-height: 48px;
+  padding: var(--space-4) var(--space-6);
+  font-size: var(--text-body);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-h3);
+  color: var(--color-neutral-800);
+  cursor: pointer;
+  list-style: none;
+  transition: background-color var(--motion-fast) var(--ease-out);
+}
+
+.faq-item__summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item__summary:hover {
+  background: var(--color-neutral-50);
+}
+
+.faq-item__summary::after {
+  content: "";
+  flex-shrink: 0;
+  width: 10px;
+  height: 10px;
+  margin-top: -3px;
+  border-right: 2px solid var(--color-neutral-500);
+  border-bottom: 2px solid var(--color-neutral-500);
+  transform: rotate(45deg);
+  transition: transform var(--motion-base) var(--ease-out);
+}
+
+.faq-item[open] .faq-item__summary::after {
+  transform: rotate(225deg);
+}
+
+.faq-item__answer {
+  padding: 0 var(--space-6) var(--space-5);
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  color: var(--color-neutral-700);
+  max-width: 65ch;
+}
+
+/*
+  Section: Waitlist / CTA (dark band)
+  - .waitlist: narrow centered container for the white form card
+  - .waitlist-card: white card on primary-900 (padding 24 mobile / 32 desktop)
+  - .form-check: custom consent checkbox, input covers the full label row
+    for a 44px+ tap target; visible focus ring via the sibling box
+  - .waitlist-success: role="status" panel, shown after the fake delay
+*/
+
+.waitlist {
+  max-width: 560px;
+}
+
+.waitlist-card {
+  display: grid;
+  gap: var(--space-5);
+  background: var(--color-white);
+  border-radius: var(--radius-xl);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-lg);
+}
+
+@media (min-width: 768px) {
+  .waitlist-card {
+    padding: var(--space-8);
+  }
+}
+
+.waitlist-card .eyebrow {
+  color: var(--color-primary-700);
+}
+
+.waitlist-card__title {
+  font-size: var(--text-h2);
+  font-weight: var(--weight-bold);
+  line-height: var(--leading-h2);
+  letter-spacing: var(--tracking-h2);
+  color: var(--color-neutral-800);
+}
+
+.waitlist-card__lead {
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  color: var(--color-neutral-600);
+  max-width: var(--measure-body);
+}
+
+.waitlist-form {
+  display: grid;
+  gap: var(--space-5);
+  margin-top: var(--space-2);
+}
+
+.waitlist-form[hidden],
+.form-message[hidden],
+.waitlist-success[hidden] {
+  display: none;
+}
+
+.waitlist-submit {
+  width: 100%;
+}
+
+.waitlist-form-error {
+  justify-content: center;
+  padding: var(--space-3);
+  background: var(--color-error-50);
+  border: 1px solid var(--color-error-600);
+  border-radius: var(--radius-md);
+}
+
+/* Consent checkbox: the input invisibly covers the whole label row */
+.form-check {
+  position: relative;
+  display: inline-flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  min-height: 44px;
+  cursor: pointer;
+}
+
+.form-check__input {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.form-check__box {
+  position: relative;
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  margin-top: 3px;
+  background: var(--color-white);
+  border: 2px solid var(--color-neutral-500);
+  border-radius: var(--radius-sm);
+  transition:
+    border-color var(--motion-fast) var(--ease-out),
+    background-color var(--motion-fast) var(--ease-out),
+    box-shadow var(--motion-fast) var(--ease-out);
+}
+
+.form-check__input:hover + .form-check__box {
+  border-color: var(--color-neutral-600);
+}
+
+.form-check__input:checked + .form-check__box {
+  background: var(--color-primary-700);
+  border-color: var(--color-primary-700);
+}
+
+.form-check__input:checked + .form-check__box::after {
+  content: "";
+  position: absolute;
+  left: 6px;
+  top: 2px;
+  width: 6px;
+  height: 10px;
+  border-right: 2px solid var(--color-white);
+  border-bottom: 2px solid var(--color-white);
+  transform: rotate(45deg);
+}
+
+.form-check__input:focus-visible + .form-check__box {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+  box-shadow: var(--shadow-focus);
+}
+
+.form-check__input[aria-invalid="true"] + .form-check__box {
+  border-color: var(--color-error-600);
+  background-color: var(--color-error-50);
+}
+
+.form-check__label {
+  font-size: var(--text-small);
+  line-height: var(--leading-small);
+  color: var(--color-neutral-600);
+}
+
+/* Success panel (announced via role="status") */
+.waitlist-success {
+  display: grid;
+  gap: var(--space-2);
+  font-weight: var(--weight-semibold);
+}
+
+.waitlist-success__title {
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  color: var(--color-success-700);
+}
+
+.waitlist-success__sub {
+  font-size: var(--text-small);
+  line-height: var(--leading-small);
+  font-weight: var(--weight-regular);
+  color: var(--color-neutral-700);
+}

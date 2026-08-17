@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShotSheet — Job sheets for espresso machine technicians</title>
+  <meta name="description" content="ShotSheet is a mobile-first job-scheduling and job-sheet tool for independent espresso machine service technicians. Plan the day, log the service work, and build quotes without juggling phone calls, texts, and paper.">
+  <meta name="theme-color" content="#6B3F25">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='6'%20fill='%236B3F25'/%3E%3Ctext%20x='16'%20y='22'%20font-family='monospace'%20font-size='15'%20font-weight='700'%20fill='%23FFFFFF'%20text-anchor='middle'%3ESS%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header" data-site-header>
+    <div class="container navbar">
+      <a class="nav-brand" href="#hero">
+        <span class="nav-mark" aria-hidden="true">SS</span>
+        <span class="nav-wordmark">ShotSheet</span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu" data-nav-menu aria-label="Main">
+        <ul class="nav-links">
+          <li><a href="#problem">Problem</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#workflow">How it works</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+        <a class="btn btn--primary btn--small nav-cta" href="#waitlist">Join waitlist</a>
+      </nav>
+
+      <button class="nav-toggle" data-nav-toggle type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
+        <span class="nav-toggle__line" aria-hidden="true"></span>
+        <span class="nav-toggle__line" aria-hidden="true"></span>
+        <span class="nav-toggle__line" aria-hidden="true"></span>
+        <span class="visually-hidden">Toggle menu</span>
+      </button>
+    </div>
+    <noscript>
+      <style>.nav-menu { display: flex !important; }</style>
+    </noscript>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+
+    <section id="hero" class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow">ShotSheet — job sheets for espresso technicians</p>
+          <h1 class="hero__title" id="hero-title">Your day is your notepad. It shouldn't be.</h1>
+          <p class="hero__lead">ShotSheet is a mobile-first job-scheduling and job-sheet tool for independent espresso machine service technicians — plan the day, log the service work, and build quotes without juggling phone calls, texts, and paper.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#waitlist">Join the waitlist</a>
+            <a class="btn btn--secondary" href="#workflow">See how it works</a>
+          </div>
+          <p class="hero__note">Built for espresso machine technicians.</p>
+          <p class="hero__micro">Early access is free while we build. No spam, no contracts.</p>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero-phone">
+            <div class="jobsheet" role="img" aria-label="Preview of the ShotSheet app: today's job sheet with three jobs — 6:45 a.m. breakdown at Café Bloom on an ECM Synchronika, 10:00 a.m. planned descale at Roast Works on a La Marzocco Linea Mini with a gasket kit and backflush disc, and 2:30 p.m. quote sent at Daily Grind.">
+              <div class="jobsheet__header">
+                <span class="jobsheet__title">Today's job sheet</span>
+                <span class="jobsheet__count">3 jobs</span>
+              </div>
+              <ul class="jobsheet__rows">
+                <li class="jobsheet__row">
+                  <span class="jobsheet__time">06:45</span>
+                  <span class="jobsheet__body">
+                    <span class="jobsheet__name">Café Bloom</span>
+                    <span class="jobsheet__meta">ECM Synchronika — group service</span>
+                  </span>
+                  <span class="chip chip--breakdown">Breakdown</span>
+                  <svg class="jobsheet__drag" viewBox="0 0 12 18" width="12" height="18" aria-hidden="true" focusable="false">
+                    <circle cx="3" cy="3" r="1.4"></circle>
+                    <circle cx="9" cy="3" r="1.4"></circle>
+                    <circle cx="3" cy="9" r="1.4"></circle>
+                    <circle cx="9" cy="9" r="1.4"></circle>
+                    <circle cx="3" cy="15" r="1.4"></circle>
+                    <circle cx="9" cy="15" r="1.4"></circle>
+                  </svg>
+                </li>
+                <li class="jobsheet__row">
+                  <span class="jobsheet__time">10:00</span>
+                  <span class="jobsheet__body">
+                    <span class="jobsheet__name">Roast Works</span>
+                    <span class="jobsheet__meta">La Marzocco Linea Mini — descale</span>
+                    <span class="jobsheet__parts">Parts: gasket kit ×1 · backflush disc</span>
+                  </span>
+                  <span class="chip chip--planned">Planned</span>
+                  <svg class="jobsheet__drag" viewBox="0 0 12 18" width="12" height="18" aria-hidden="true" focusable="false">
+                    <circle cx="3" cy="3" r="1.4"></circle>
+                    <circle cx="9" cy="3" r="1.4"></circle>
+                    <circle cx="3" cy="9" r="1.4"></circle>
+                    <circle cx="9" cy="9" r="1.4"></circle>
+                    <circle cx="3" cy="15" r="1.4"></circle>
+                    <circle cx="9" cy="15" r="1.4"></circle>
+                  </svg>
+                </li>
+                <li class="jobsheet__row">
+                  <span class="jobsheet__time">14:30</span>
+                  <span class="jobsheet__body">
+                    <span class="jobsheet__name">Daily Grind</span>
+                    <span class="jobsheet__meta">Bezzera BZ10 — quote &amp; pressure check</span>
+                  </span>
+                  <span class="chip chip--done">Quote sent</span>
+                  <svg class="jobsheet__drag" viewBox="0 0 12 18" width="12" height="18" aria-hidden="true" focusable="false">
+                    <circle cx="3" cy="3" r="1.4"></circle>
+                    <circle cx="9" cy="3" r="1.4"></circle>
+                    <circle cx="3" cy="9" r="1.4"></circle>
+                    <circle cx="9" cy="9" r="1.4"></circle>
+                    <circle cx="3" cy="15" r="1.4"></circle>
+                    <circle cx="9" cy="15" r="1.4"></circle>
+                  </svg>
+                </li>
+              </ul>
+              <p class="jobsheet__hint">Tap and drag to re-sequence the day.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="problem" class="section section--tint" aria-labelledby="problem-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">The problem</p>
+          <h2 class="section-title" id="problem-title">Your week lives in your head and your text thread.</h2>
+          <p class="section-lead">It's 6:45 a.m. and the phone is already ringing: a café is down, a descale is booked for 10:00, and a third job arrived overnight in a text thread. By midday the 10:00 slot has two jobs in it, the gasket the machine needs is still on the shelf, and the quote given over the phone was for the wrong part. The evening is then spent re-typing job sheets from memory — and the invoice ends up under-billed.</p>
+          <p class="problem-alternative">Right now that stack is a phone, a text thread, a paper notepad in the van, a calendar with no job details, and a spreadsheet of quotes nobody updates. Every tool solves one slice of the job, and none of them connect — the technician's brain is the database, and the database has no backup.</p>
+        </div>
+
+        <ul class="problem-grid">
+          <li class="problem-card card">
+            <h3 class="problem-card__title">Double-booked days</h3>
+            <p class="problem-card__text">Jobs arrive by phone call, text message, and café owners stopping you at the bar. There's no single source of truth for "what am I doing at 10:00 today?"</p>
+          </li>
+          <li class="problem-card card">
+            <h3 class="problem-card__title">Lost context between call and site</h3>
+            <p class="problem-card__text">The urgency, the address, the machine model, and the parts situation live scattered across voicemails, texts, and sticky notes — and you're forty minutes from the next café.</p>
+          </li>
+          <li class="problem-card card">
+            <h3 class="problem-card__title">Forgotten parts &amp; pricing</h3>
+            <p class="problem-card__text">You quoted a gasket swap over the phone, but this machine takes a different gasket — so the price is wrong before the job starts.</p>
+            <p class="quote-strip">"I quoted €180 over the phone, but the model needed a different gasket."</p>
+          </li>
+          <li class="problem-card card">
+            <h3 class="problem-card__title">Evening paperwork</h3>
+            <p class="problem-card__text">Job sheets, parts lists, and invoices are typed up at night from memory — so jobs get under-billed and write-ups stay inconsistent.</p>
+          </li>
+        </ul>
+
+        <div class="problem-value">
+          <h3 class="problem-value__title">ShotSheet turns the technician's brain and text thread into one job sheet, so no call gets missed, no part gets forgotten, and no invoice gets under-billed.</h3>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Features</p>
+          <h2 class="section-title" id="features-title">One tool, three connected pieces.</h2>
+          <p class="section-lead">Three connected pieces that replace the phone, the notepad, and the invoice typed up after dark.</p>
+        </div>
+
+        <ul class="feature-grid">
+          <li class="feature-card card">
+            <span class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <rect x="3.5" y="5" width="17" height="15.5" rx="2.5"></rect>
+                <line x1="3.5" y1="9.5" x2="20.5" y2="9.5"></line>
+                <line x1="8" y1="3" x2="8" y2="6.5"></line>
+                <line x1="16" y1="3" x2="16" y2="6.5"></line>
+                <line x1="7.5" y1="13.5" x2="16.5" y2="13.5"></line>
+                <line x1="7.5" y1="16.5" x2="13.5" y2="16.5"></line>
+              </svg>
+            </span>
+            <h3 class="feature-card__title">The day sheet</h3>
+            <p class="feature-card__text">Every job on one list: café, contact, machine model, time window, and a priority flag. When a breakdown lands, tap-and-move re-sequences the day instead of double-booking it.</p>
+            <p class="feature-card__connects">Connects to: the machine service log</p>
+          </li>
+          <li class="feature-card card">
+            <span class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <rect x="6" y="4" width="12" height="17" rx="2.5"></rect>
+                <path d="M9 4a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2"></path>
+                <line x1="9.5" y1="10" x2="14.5" y2="10"></line>
+                <line x1="9.5" y1="13.5" x2="14.5" y2="13.5"></line>
+                <line x1="9.5" y1="17" x2="12.5" y2="17"></line>
+              </svg>
+            </span>
+            <h3 class="feature-card__title">The machine service log</h3>
+            <p class="feature-card__text">Every job links to the machine it was done on — what was fitted, what was noted, what it cost. The next visit starts with the full story, not a fresh guess.</p>
+            <p class="feature-card__connects">Connects to: the quick quote builder</p>
+          </li>
+          <li class="feature-card card">
+            <span class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <rect x="5" y="3" width="14" height="18" rx="2.5"></rect>
+                <line x1="9" y1="9" x2="15" y2="9"></line>
+                <line x1="9" y1="12.5" x2="15" y2="12.5"></line>
+                <path d="M10 16.5l1.4 1.4 2.8-2.8"></path>
+              </svg>
+            </span>
+            <h3 class="feature-card__title">The quick quote builder</h3>
+            <p class="feature-card__text">Parts used plus time on site becomes a quote line you can send from the phone before driving off — no re-typing the job sheet at the kitchen table.</p>
+            <p class="feature-card__connects">Connects to: the day sheet</p>
+          </li>
+        </ul>
+
+        <p class="features-note">No client portal, no fleet tracking, no inventory warehouse — just the day, the machine, and the money.</p>
+      </div>
+    </section>
+
+    <section id="workflow" class="section section--tint" aria-labelledby="workflow-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">How it works</p>
+          <h2 class="section-title" id="workflow-title">A day with ShotSheet.</h2>
+          <p class="section-lead">One honest day in three steps: a breakdown lands and the day re-sequences itself, the machine's history opens before the service starts, and the quote goes out from the van before the next call.</p>
+        </div>
+
+        <ol class="workflow-steps">
+          <li class="workflow-step card card--interactive">
+            <div class="workflow-step__rail" aria-hidden="true">
+              <span class="workflow-step__time">06:45</span>
+            </div>
+            <div class="workflow-step__content">
+              <p class="workflow-step__meta">Step 01</p>
+              <h3 class="workflow-step__title">The breakdown lands.</h3>
+              <p class="workflow-step__text">A café calls: machine down, first service of the day. One tap slots the job and the day re-sequences itself — the 10:00 descale moves, and nothing gets double-booked.</p>
+              <div class="workflow-strip" aria-hidden="true">
+                <span class="workflow-strip__body">
+                  <span class="jobsheet__name">Café Bloom</span>
+                  <span class="jobsheet__meta">ECM Synchronika — group service</span>
+                </span>
+                <span class="chip chip--breakdown">Breakdown</span>
+              </div>
+            </div>
+          </li>
+          <li class="workflow-step card card--interactive">
+            <div class="workflow-step__rail" aria-hidden="true">
+              <span class="workflow-step__time">10:00</span>
+            </div>
+            <div class="workflow-step__content">
+              <p class="workflow-step__meta">Step 02</p>
+              <h3 class="workflow-step__title">The machine log opens.</h3>
+              <p class="workflow-step__text">That machine's history is already on screen: last descale, parts fitted, warranty terms. You know the story before you open the front panel.</p>
+              <div class="workflow-strip" aria-hidden="true">
+                <span class="workflow-strip__body">
+                  <span class="jobsheet__name">Roast Works</span>
+                  <span class="jobsheet__meta">La Marzocco Linea Mini — descale</span>
+                </span>
+                <span class="chip chip--planned">Planned</span>
+              </div>
+            </div>
+          </li>
+          <li class="workflow-step card card--interactive">
+            <div class="workflow-step__rail" aria-hidden="true">
+              <span class="workflow-step__time">14:30</span>
+            </div>
+            <div class="workflow-step__content">
+              <p class="workflow-step__meta">Step 03</p>
+              <h3 class="workflow-step__title">The quote sends itself.</h3>
+              <p class="workflow-step__text">Parts used and time on site become a quote line, sent from the van before the next call. The job sheet is done before you leave the car park.</p>
+              <div class="workflow-strip" aria-hidden="true">
+                <span class="workflow-strip__body">
+                  <span class="jobsheet__name">Daily Grind</span>
+                  <span class="jobsheet__meta">Bezzera BZ10 — quote &amp; pressure check</span>
+                </span>
+                <span class="chip chip--done">Quote sent</span>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="pricing" class="section" aria-labelledby="pricing-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Pricing</p>
+          <h2 class="section-title" id="pricing-title">Honest pricing. No invented numbers.</h2>
+          <p class="section-lead">Early access is free while we build. When pricing is real, it will be a simple flat monthly subscription per technician — no per-job fees, no contracts.</p>
+        </div>
+
+        <div class="pricing-card card card--emphasized">
+          <p class="pricing-card__badge">Free while we build</p>
+          <h3 class="pricing-card__title">The model, plainly: waitlist now, subscription later.</h3>
+          <p class="pricing-card__text">Joining costs nothing and takes a minute — your name and email. Early access is a subscription, and its price is set with the first launch cohort: you'll hear the price before you commit to anything, with no surprise billing.</p>
+          <ul class="pricing-card__list">
+            <li>Your spot in the early-access launch cohort, in signup order</li>
+            <li>The launch rate locked in as a waitlist member</li>
+            <li>Nothing to pay until we send you a real price</li>
+          </ul>
+          <p class="pricing-card__note">Pay per tech, not per job — the tool only works if you keep using it.</p>
+          <a class="btn btn--primary pricing-card__cta" href="#waitlist">Join the waitlist</a>
+        </div>
+
+        <div class="pricing-later">
+          <h3 class="pricing-later__title">What we'll charge for later</h3>
+          <p class="pricing-later__intro">No prices yet — here's the shape, so there are no surprises when we announce.</p>
+          <ul class="pricing-later__list">
+            <li>A flat monthly subscription per technician — no per-job fees, no contracts, no add-ons.</li>
+            <li>A small-team tier for 2–3 techs sharing the same day sheet.</li>
+            <li>Real numbers only: the price is set with the first launch cohort and announced before anyone pays.</li>
+          </ul>
+          <p class="pricing-later__note">No euro amounts on this page on purpose — none of them are final.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section section--tint" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">FAQ</p>
+          <h2 class="section-title" id="faq-title">Questions techs actually ask.</h2>
+          <p class="section-lead">Dead zones, devices, pricing, data — the questions a solo technician actually asks, answered straight.</p>
+        </div>
+
+        <div class="faq">
+          <details class="faq-item">
+            <summary class="faq-item__summary">Do I need a new device to use ShotSheet?</summary>
+            <div class="faq-item__answer">
+              <p>No. ShotSheet is built for the phone you already run the business from — no extra hardware, no office computer, and no onboarding calls: one screen per job, not a CRM.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-item__summary">Can I use it with no internet at the shop?</summary>
+            <div class="faq-item__answer">
+              <p>Yes. The day sheet and machine history are designed to work without a signal, like a paper job sheet that syncs itself when you're back in range. Dead-zone cafés are exactly where the job happens.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-item__summary">When does early access start?</summary>
+            <div class="faq-item__answer">
+              <p>When it's ready — we won't publish a date we can't keep. The waitlist hears first, in signup order, and you'll get a real invite before early access opens to anyone else.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-item__summary">What does it cost after early access?</summary>
+            <div class="faq-item__answer">
+              <p>A simple flat monthly subscription per technician — no per-job fees, no contracts. The price is set with the first launch cohort, and you'll hear it before you commit. Waitlist members keep a locked-in launch rate.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-item__summary">What happens to my data?</summary>
+            <div class="faq-item__answer">
+              <p>Your data stays yours. You can export it and leave anytime, and we don't sell data — the waitlist only asks for your name, email, and team size, and the app is held to the same standard.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-item__summary">Is my client's info private?</summary>
+            <div class="faq-item__answer">
+              <p>Yes. Your café list, machines, and contact details live in your day sheet, not in shared inboxes and notepads — and we won't use them to contact your customers. The privacy page spells out exactly what an MVP does and doesn't do.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="waitlist" class="section section--dark" aria-labelledby="waitlist-title">
+      <div class="container waitlist">
+        <div class="waitlist-card">
+          <p class="eyebrow">Waitlist</p>
+          <h2 class="waitlist-card__title" id="waitlist-title">Skip the notepad. Start the list.</h2>
+          <p class="waitlist-card__lead">Name, email, and team size only — we'll email you when early access opens, and nothing else. No spam, unsubscribe anytime.</p>
+
+          <form class="waitlist-form" id="waitlist-form" data-waitlist-form novalidate>
+            <div class="form-field">
+              <label class="form-label" for="waitlist-name">Full name <span class="form-label__req" aria-hidden="true">*</span></label>
+              <input class="form-input" type="text" id="waitlist-name" name="name" autocomplete="name" required aria-describedby="waitlist-name-error">
+              <p class="form-message form-message--error" id="waitlist-name-error" hidden></p>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="waitlist-email">Email <span class="form-label__req" aria-hidden="true">*</span></label>
+              <input class="form-input" type="email" id="waitlist-email" name="email" autocomplete="email" inputmode="email" required aria-describedby="waitlist-email-error">
+              <p class="form-message form-message--error" id="waitlist-email-error" hidden></p>
+            </div>
+
+            <div class="form-field">
+              <label class="form-label" for="waitlist-team">How many techs in your team? <span aria-hidden="true">(optional)</span></label>
+              <select class="form-select" id="waitlist-team" name="team-size">
+                <option value="just-me">Just me</option>
+                <option value="2-3">2–3 techs</option>
+                <option value="more-than-3">More than 3</option>
+              </select>
+            </div>
+
+            <div class="form-field form-field--consent">
+              <label class="form-check" for="waitlist-consent">
+                <input class="form-check__input" type="checkbox" id="waitlist-consent" name="consent" required aria-describedby="waitlist-consent-error">
+                <span class="form-check__box" aria-hidden="true"></span>
+                <span class="form-check__label">We'll email you when early access opens — nothing else, unsubscribe anytime.</span>
+              </label>
+              <p class="form-message form-message--error" id="waitlist-consent-error" hidden></p>
+            </div>
+
+            <p class="form-message form-message--error waitlist-form-error" id="waitlist-form-error" role="alert" hidden></p>
+
+            <button class="btn btn--primary waitlist-submit" type="submit" data-waitlist-submit>Join the early-access waitlist</button>
+          </form>
+
+          <div class="waitlist-success form-success-panel" id="waitlist-success" role="status" tabindex="-1" hidden>
+            <p class="waitlist-success__title">You're on the list — we'll email you when early access opens.</p>
+            <p class="waitlist-success__sub">We'll only email you about ShotSheet early access. Nothing else — and you can unsubscribe anytime.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer">
+      <div class="footer__brand">
+        <a class="nav-brand" href="#hero">
+          <span class="nav-mark" aria-hidden="true">SS</span>
+          <span class="nav-wordmark">ShotSheet</span>
+        </a>
+        <p class="footer__tagline">Field-service job sheets for espresso technicians.</p>
+      </div>
+
+      <nav class="footer__col" aria-label="Product">
+        <h3 class="footer__title">Product</h3>
+        <ul class="footer__list">
+          <li><a href="#problem">Problem</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#workflow">How it works</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#waitlist">Waitlist</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer__col" aria-label="Legal">
+        <h3 class="footer__title">Legal</h3>
+        <ul class="footer__list">
+          <li><a href="privacy.html">Privacy (MVP placeholder)</a></li>
+          <li><a href="terms.html">Terms (MVP placeholder)</a></li>
+          <li><a href="#main-content">Back to top</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__col">
+        <h3 class="footer__title">Contact</h3>
+        <p class="footer__contact">Contact details come with your early-access invite.</p>
+      </div>
+
+      <p class="footer__note">This is an MVP landing page. Privacy and Terms are placeholders, not legal advice.</p>
+      <p class="footer__copyright">© 2026 ShotSheet</p>
+    </div>
+  </footer>
+</body>
+</html>

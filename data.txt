@@ -1,0 +1,762 @@
+
+	You are my product-engineering pair for Day 12: Weekly Integration — Product Design to Responsive Startup MVP.
+
+First inspect the existing project and understand its current structure. Do not start coding immediately.
+
+Project goal:
+Build a professional, responsive Startup MVP Marketing Site that takes a startup idea from product brief ? design direction ? implementation ? QA ? deployment.
+
+Before coding, verify that the product has:
+
+* A clear target user
+* A clear problem
+* A clear value proposition
+* A logical landing-page funnel from awareness to action
+* A realistic MVP scope
+
+The site must include at least 7 meaningful sections:
+
+1. Navbar
+2. Hero
+3. Problem / Value Proposition
+4. Features
+5. How It Works / Workflow
+6. Pricing / Business Model
+7. FAQ
+8. Waitlist / CTA
+9. Footer
+
+Required functionality:
+
+* Responsive desktop and mobile experience
+* Working navigation
+* Working waitlist form UI with clear purpose and consent language
+* Pricing/business model explanation
+* FAQ interaction
+* Privacy placeholder page/section
+* Terms placeholder page/section
+* Accessible semantic HTML
+* Keyboard-friendly interactions
+* Proper form labels and focus states
+* Responsive images where appropriate
+* Reusable UI patterns
+* Design tokens/system variables
+* Mobile-first responsive behavior
+* No fake testimonials
+* No unexplained generated dependencies
+* No placeholder copy in the final launch version
+
+Reuse useful patterns from Day 11 UI Kit where appropriate, but document what was reused and what was newly learned.
+
+Important workflow:
+
+1. Inspect the repository.
+2. Identify existing files and technologies.
+3. Create a product brief.
+4. Create implementation plan mapped to acceptance criteria.
+5. Do not code yet.
+6. Present the plan for review.
+7. After approval, implement one major section at a time.
+8. After each major section, stop and report what changed.
+9. I will personally inspect the changes before continuing.
+
+Do not make assumptions about missing product information. If something is unclear, identify the decision that needs to be made.
+
+Never use passwords, API keys, private customer data, production credentials, or secrets.
+
+Do not deploy or make destructive changes without explicit approval.
+
+
+Before writing application code, create a concise product brief for this Startup MVP.
+
+Include:
+
+1. Product name
+2. One-sentence product description
+3. Target user
+4. User problem
+5. Current alternative/workaround
+6. Product solution
+7. Core value proposition
+8. Primary user goal
+9. Primary CTA
+10. Secondary CTA
+11. Business model
+12. MVP scope
+13. Out-of-scope features
+14. Landing-page funnel
+15. Key user journey
+16. Accessibility requirements
+17. Responsive requirements
+18. Acceptance criteria
+19. Success criteria
+
+Then map every required website section to the product story.
+
+Do not invent fake testimonials, fake customers, fake statistics, or fake company claims.
+
+If the current project already contains a startup concept, use that concept instead of inventing a completely different one.
+
+Save the result as:
+
+PRODUCT-BRIEF.md
+
+Do not modify the main application yet.
+
+Using the approved product brief, create three clearly different visual directions for the Startup MVP.
+
+For each direction define:
+
+* Visual personality
+* Color approach
+* Typography approach
+* Layout style
+* Hero composition
+* Card style
+* CTA style
+* Navigation style
+* Mobile behavior
+* Why it fits the target user
+* Technical implementation difficulty
+
+Then compare the three directions using these criteria:
+
+* User clarity
+* Trust
+* Conversion potential
+* Accessibility
+* Responsive feasibility
+* Development complexity
+* Consistency with the product
+* Reusability of Day 11 UI patterns
+
+Recommend ONE direction.
+
+Do not implement the website yet.
+
+Save the decision and rejected directions in:
+
+DESIGN-DIRECTION.md
+Create a practical UI specification that can be used to refine the Startup MVP in Figma.
+
+Define:
+
+* Desktop frame
+* Mobile frame
+* Container width
+* Spacing system
+* Typography scale
+* Color tokens
+* Border radius
+* Shadows
+* Buttons
+* Form fields
+* Cards
+* Navigation
+* Section spacing
+* Responsive breakpoints
+* Interactive states
+* Accessibility considerations
+
+The design must be consistent with the selected design direction.
+
+Also create a section-by-section wireframe specification for:
+
+Navbar
+Hero
+Problem
+Features
+Workflow
+Pricing
+FAQ
+Waitlist CTA
+Footer
+
+This is a design/support artefact, not application code.
+
+Save it as:
+
+UI-SPEC.md
+Now inspect the existing repository again and create the implementation plan.
+
+Do NOT write application code yet.
+
+Map the implementation into small tasks:
+
+Phase 1 — Project structure
+Phase 2 — Design tokens
+Phase 3 — Navbar
+Phase 4 — Hero
+Phase 5 — Problem / Value Proposition
+Phase 6 — Features
+Phase 7 — Workflow
+Phase 8 — Pricing
+Phase 9 — FAQ
+Phase 10 — Waitlist
+Phase 11 — Privacy and Terms
+Phase 12 — Footer
+Phase 13 — Responsive behavior
+Phase 14 — Accessibility audit
+Phase 15 — Content audit
+Phase 16 — Testing
+Phase 17 — Documentation
+Phase 18 — Deployment preparation
+
+For every phase specify:
+
+* Files affected
+* Expected result
+* Acceptance criteria
+* Possible risks
+* Manual verification steps
+
+Identify the smallest core path that should work first.
+
+Do not implement anything until the plan is complete.
+
+Begin implementation using the approved product brief, design direction, UI specification, and implementation plan.
+
+Work as my product-engineering pair.
+
+Rules:
+
+* Work on ONE major section at a time.
+* Do not implement the entire website in one operation.
+* Reuse existing Day 11 patterns only when they genuinely fit.
+* Use system design tokens instead of random values.
+* Keep components reusable.
+* Use semantic HTML.
+* Keep accessibility in mind from the beginning.
+* Do not add unnecessary dependencies.
+* Do not create fake testimonials or fake metrics.
+* Do not add secrets or credentials.
+* Do not modify unrelated files.
+
+Start ONLY with:
+
+1. Project structure
+2. Design tokens
+3. Global styles
+4. Navbar
+5. Hero
+
+After completing these, STOP.
+
+Report:
+
+* Files created/modified
+* What was implemented
+* Acceptance criteria completed
+* Accessibility decisions
+* Responsive decisions
+* Any assumptions
+* Any issues requiring manual review
+
+Do not continue to the next sections until I review the output.
+ Continue from the existing implementation.
+
+Implement ONLY these sections:
+
+1. Problem / Value Proposition
+2. Features
+3. How It Works / Workflow
+
+Requirements:
+
+* Follow the approved product story.
+* Keep the content specific to the startup.
+* Use reusable components.
+* Maintain the existing design tokens.
+* Maintain visual hierarchy.
+* Ensure desktop and mobile layouts work.
+* Use semantic structure.
+* Add appropriate accessibility attributes only where needed.
+* Do not introduce unnecessary libraries.
+* Do not change unrelated sections.
+
+After implementation STOP and provide:
+
+* Changed files
+* What was implemented
+* Responsive behavior
+* Accessibility checks
+* Any issues found
+* Manual testing steps
+
+Do not continue to pricing or FAQ yet.
+
+Continue from the current project.
+
+Implement ONLY:
+
+1. Pricing / Business Model
+2. FAQ
+3. Waitlist / CTA
+
+Requirements:
+
+Pricing:
+
+* Clearly explain the business model.
+* Avoid fake pricing claims if the startup does not have finalized pricing.
+* Make the value exchange understandable.
+
+FAQ:
+
+* Use real questions a potential user would ask.
+* Avoid generic filler.
+* Make the interaction keyboard accessible.
+* Ensure the content is useful even without JavaScript where practical.
+
+Waitlist:
+
+* Clear purpose.
+* Name/email fields only if genuinely needed.
+* Proper labels.
+* Consent language.
+* Clear submit state.
+* Clear success/error state.
+* Do not connect to a real backend unless one already exists.
+* Do not expose credentials.
+
+Keep the current design system and responsive behavior.
+
+After implementation STOP and report the changes for review.
+ Continue from the current implementation.
+
+Implement:
+
+1. Privacy placeholder page
+2. Terms placeholder page
+3. Footer
+
+Requirements:
+
+* Clearly label these as MVP placeholders where appropriate.
+* Do not present placeholder legal text as finalized legal advice.
+* Add working navigation links.
+* Ensure mobile layout is complete.
+* Maintain the existing design system.
+* Use semantic HTML.
+* Ensure footer links are keyboard accessible.
+
+Also verify that every navbar and footer link points somewhere valid.
+
+After completing this task, STOP and report:
+
+* Files changed
+* Links created
+* Broken-link checks
+* Responsive checks
+Do NOT add new features.
+
+Audit the complete Startup MVP against:
+
+Responsive:
+
+* 320px
+* 375px
+* 768px
+* 1024px
+* Desktop
+
+Check:
+
+* Horizontal overflow
+* Navbar wrapping/overflow
+* Hero heading size
+* Button overflow
+* Cards
+* Images
+* Forms
+* Pricing layout
+* FAQ
+* Footer
+* Spacing
+* Touch targets
+
+Accessibility:
+
+* Semantic HTML
+* Heading hierarchy
+* Form labels
+* Keyboard navigation
+* Visible focus states
+* Color contrast
+* Alt text
+* Button/link distinction
+* Accessible FAQ interaction
+* Reduced-motion consideration
+* Error/success states
+
+Fix only real issues you discover.
+
+For every fix, explain:
+
+* Problem
+* Root cause
+* Fix
+* How you verified it
+
+Do not redesign the site during this audit.
+
+Audit the entire website as a product designer.
+
+Verify that the page tells one coherent story:
+
+Problem ? User ? Solution ? Benefits ? How It Works ? Business Model ? FAQ ? Waitlist
+
+Check for:
+
+* Generic copy
+* Placeholder text
+* Contradictory claims
+* Unclear CTA
+* Weak value proposition
+* Repeated content
+* Fake testimonials
+* Fake statistics
+* Unnecessary sections
+* Confusing terminology
+
+Do not rewrite everything automatically.
+
+First provide a list of problems found and recommended changes.
+
+Only make changes after identifying the issues clearly.
+
+Create and run a practical QA checklist for the Startup MVP.
+
+Test:
+
+Functional:
+
+* Navigation
+* CTA buttons
+* Waitlist form
+* FAQ
+* Privacy link
+* Terms link
+* Footer links
+
+Responsive:
+
+* 320px
+* 375px
+* 768px
+* Desktop
+
+Accessibility:
+
+* Keyboard navigation
+* Focus states
+* Form labels
+* Heading structure
+* Alt text
+* Contrast
+* Interactive controls
+
+Visual:
+
+* Spacing
+* Alignment
+* Typography
+* Design tokens
+* Consistency
+* Images
+
+Performance/basic quality:
+
+* Console errors
+* Broken assets
+* Broken links
+* Unnecessary dependencies
+
+Create:
+
+QA-CHECKLIST.md
+
+For each failed test:
+
+* Record the problem
+* Identify likely cause
+* Fix it
+* Re-test it
+* Record the result
+
+Do not add new features during QA.
+Create an analytics event plan for the Startup MVP.
+
+Do not implement analytics code yet.
+
+Document conceptual events such as:
+
+* page_view
+* hero_cta_click
+* feature_section_view
+* pricing_view
+* faq_open
+* waitlist_start
+* waitlist_submit
+* waitlist_success
+* waitlist_error
+
+For each event define:
+
+* Event name
+* Trigger
+* Purpose
+* Important properties
+* Privacy considerations
+
+Keep the plan privacy-friendly and avoid collecting unnecessary personal information.
+
+Save as:
+
+ANALYTICS-PLAN.md
+Create or update README.md for the Startup MVP.
+
+Include:
+
+# Project Overview
+
+* Product name
+* Product problem
+* Target user
+* Value proposition
+
+# Features
+
+* Main implemented features
+
+# Tech Stack
+
+# Project Structure
+
+# Setup Instructions
+
+# Development Commands
+
+# Design
+
+* Design direction
+* Reused Day 11 patterns
+* Newly learned/implemented concepts
+
+# Responsive Design
+
+# Accessibility
+
+# Testing
+
+* QA performed
+* Test results
+
+# Screenshots
+
+Add clear placeholders/locations for screenshots if screenshots are not available yet.
+
+# Deployment
+
+* Live/demo link placeholder if not deployed yet
+
+# Limitations
+
+* Current MVP limitations
+
+# Analytics
+
+* Reference ANALYTICS-PLAN.md
+
+# AI Usage
+
+* Reference AI-LOG.md
+
+# Future Backlog
+
+Do not claim that something is implemented if it is not actually implemented.
+ Create AI-LOG.md documenting the AI-assisted development process.
+
+Include:
+
+1. Initial planning prompt
+2. Product decisions made before coding
+3. AI suggestions accepted
+4. AI suggestions rejected
+5. Why suggestions were rejected
+6. OpenCode tasks performed
+7. Errors encountered
+8. How errors were solved
+9. At least one manual correction made by the student
+10. What the AI generated
+11. What the student personally inspected
+12. What was learned
+13. Any generated dependency and why it exists
+
+Do not fabricate events.
+
+Only document decisions and corrections that actually happened during this project.
+Prepare the repository for the Day 12 Git workflow.
+
+Repository:
+week-02-startup-mvp-site
+
+Use a branch-per-feature workflow.
+
+Recommended branches:
+
+* feature/project-foundation
+* feature/hero
+* feature/features-workflow
+* feature/pricing-faq
+* feature/waitlist
+* feature/responsive-accessibility
+* feature/documentation
+
+Rules:
+
+* Keep commits small and meaningful.
+* Do not create meaningless commits.
+* Do not commit secrets.
+* Do not rewrite Git history unnecessarily.
+* Do not push unless explicitly requested.
+* Do not create a release until the final QA is complete.
+
+First inspect the current Git state and report it.
+
+Do not execute destructive Git commands.
+Perform the final acceptance audit for Day 12.
+
+Check every requirement:
+
+* [ ] Complete startup narrative
+* [ ] Clear target user
+* [ ] Clear problem
+* [ ] Clear value proposition
+* [ ] Responsive desktop UI
+* [ ] Responsive mobile UI
+* [ ] At least seven meaningful sections
+* [ ] Working navigation
+* [ ] Waitlist form UI
+* [ ] Clear consent language
+* [ ] Pricing/business model explanation
+* [ ] FAQ
+* [ ] Privacy placeholder
+* [ ] Terms placeholder
+* [ ] Accessibility audit completed
+* [ ] Responsive audit completed
+* [ ] QA evidence created
+* [ ] Analytics event plan documented
+* [ ] README completed
+* [ ] AI-LOG completed
+* [ ] Design/support artefact completed
+* [ ] No fake testimonials
+* [ ] No unexplained dependencies
+* [ ] No secrets
+* [ ] Repository and deployment are consistent
+
+For every requirement mark:
+PASS / FAIL / NEEDS REVIEW
+
+For every FAIL or NEEDS REVIEW:
+
+* Explain the issue
+* Identify the file
+* Recommend the smallest fix
+
+Do not automatically add new features.
+Prepare the Startup MVP for release v1.0.0.
+
+Before release:
+
+1. Run the application.
+2. Run the available tests.
+3. Check the production build.
+4. Check console errors.
+5. Check broken links.
+6. Check responsive behavior.
+7. Check accessibility basics.
+8. Check that README is accurate.
+9. Check that AI-LOG exists.
+10. Check that QA evidence exists.
+11. Check that no secrets are committed.
+12. Check Git status.
+13. Confirm repository and deployment contain the same final version.
+
+Do not create the release if critical issues remain.
+
+Prepare a concise release note containing:
+
+* Version
+* Main features
+* QA status
+* Known limitations
+* Next improvement
+
+Release target:
+
+v1.0.0
+
+Do not push or publish until I explicitly approve.
+Create a two-minute demonstration script for my Day 12 Startup MVP.
+
+The demonstration must clearly show:
+
+1. The problem
+2. The target user
+3. The product solution
+4. The working feature
+5. One bug that was found and fixed
+6. One AI suggestion that was rejected
+7. One design decision
+8. One accessibility/responsive improvement
+9. The live/demo version
+10. One next improvement
+
+Keep the explanation simple and natural enough to speak without reading every word.
+
+Do not invent bugs, AI suggestions, or decisions that did not actually happen.
+Create a complete portfolio case study for the Startup MVP Marketing Site.
+
+Structure:
+
+1. Project Overview
+2. Product Brief
+3. Target User
+4. Problem
+5. Value Proposition
+6. Design Exploration
+7. Rejected Directions
+8. Selected Direction
+9. Figma Design
+10. Design System
+11. Implementation
+12. Responsive Strategy
+13. Accessibility
+14. AI-Assisted Development
+15. AI Suggestions Accepted
+16. AI Suggestions Rejected
+17. Manual Corrections
+18. QA Findings
+19. Bug Fixed
+20. Final Product
+21. Live Deployment
+22. Limitations
+23. Future Backlog
+24. Key Learnings
+
+Use actual project evidence only.
+
+Do not exaggerate results or invent metrics.
+
+Include placeholders for:
+
+* Product brief screenshot
+* Rejected design directions
+* Figma desktop frame
+* Figma mobile frame
+* Final website screenshots
+* QA evidence
+* GitHub repository
+* Live deployment
+
